@@ -36,7 +36,8 @@ df_filtro2 = df.query('location == "ASIA" or location == "CHINA"')
 
 fig3 = px.histogram(df_filtro2, x = 'date', y = 'daily_vaccinations',
                     color = 'location',
-                    title = 'Dados comparativos de pessoas diariamente vacinadas')
+                    title = 'Dados comparativos de pessoas diariamente vacinadas',
+                   barmode="group", text_auto=True)
 fig3.update_layout(xaxis_title = 'Data', yaxis_title = 'Total')
 fig3.show()
 
